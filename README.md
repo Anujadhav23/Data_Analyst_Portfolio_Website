@@ -2,6 +2,10 @@
 
 A modern, high-performance personal portfolio website built using **React**, **TypeScript**, **TailwindCSS**, and **TanStack Start (SSR)**, powered by **Supabase** for database operations and real-time visitor analytics.
 
+🔗 **Live Deployment**: [data-analyst-portfolio-website-nine.vercel.app](https://data-analyst-portfolio-website-nine.vercel.app/)  
+💼 **LinkedIn Profile**: [linkedin.com/in/aniket-45-jadhav](https://www.linkedin.com/in/aniket-45-jadhav/)
+
+
 ---
 
 ## 🚀 Features
@@ -119,6 +123,15 @@ To deploy this project to Vercel:
 2. Import the project in the **Vercel Dashboard**.
 3. In **Project Settings > Environment Variables**, add the environment variables defined in your `.env` file (ensure `SUPABASE_SERVICE_ROLE_KEY` and `RESEND_API_KEY` are marked as secret/private).
 4. Click **Deploy**. Vercel will build the SSR app and serve it on serverless API handlers.
+
+---
+
+## 💡 Tips & Production Best Practices
+
+* **Environment Syncing**: When updating environment variables, remember to sync them in both your local `.env` file and Vercel under **Project Settings > Environment Variables** (then trigger a new deployment).
+* **Database Migration Updates**: To reflect database schema changes or RLS adjustments in Supabase, execute the SQL files in the online **Supabase SQL Editor**.
+* **Cold Starts**: If you notice a brief delay when first accessing the `/admin` dashboard, this is standard serverless function cold starts on Vercel. Subsequent loads are cached and load instantly.
+* **GDPR Compliance**: The Cookie Consent banner is configured to load Google Analytics (`window.gtag`) and local tracking code only after the user grants explicit consent, ensuring strict compliance.
 
 ---
 
